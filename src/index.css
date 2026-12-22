@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: oklch(71.1% 0.019 323.02);
+  color: #f1f5f9;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background-image: url("./resources/bg-image.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
